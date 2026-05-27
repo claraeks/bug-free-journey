@@ -10,3 +10,8 @@ Types of Lists
 3. Thirdly
 4. I can't think of a fourth thing
 5. V
+
+Groceries:
+- apple
+- banana
+- cookies
