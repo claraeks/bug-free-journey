@@ -15,3 +15,11 @@ Groceries:
 - apple
 - banana
 - cookies
+
+| First Name | Last Name |
+| ---------- | --------- |
+| Clara | Smith|
+| Elle | Woods|
+| Meryl | Streep |
+
+~~Anything can be a name.~~
